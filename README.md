@@ -1,4 +1,4 @@
-# MFX 0.5 Hardware Test · Build 0060
+# MFX 0.5
 
 MFX boots an Akai rack sampler as a live stereo effect.
 
@@ -30,4 +30,4 @@ Akai HD format. See the [FlashFloppy Akai guide](https://github.com/keirf/flashf
 
 ## Updating the download files
 
-Repository maintainers can replace an image using **Add file → Upload files**. Keep the filename `mfx.hfe` or `mfx.img`, then click **Commit changes** to publish the replacement. Upload the matching HFE and IMG together for each build and update the build number in this README.
+Repository maintainers can replace an image using **Add file → Upload files**. Keep the filename `mfx.hfe` or `mfx.img`, then click **Commit changes** to publish the replacement. Upload the matching HFE and IMG together for each build and update the version in this README.
