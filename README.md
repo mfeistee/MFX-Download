@@ -27,7 +27,3 @@ You need a Gotek running FlashFloppy and a USB drive that already works with it.
 
 Set `host = akai` in the active `FF.CFG` so FlashFloppy recognizes the raw
 Akai HD format. See the [FlashFloppy Akai guide](https://github.com/keirf/flashfloppy/wiki/Host-Platforms#akai).
-
-## Updating the download files
-
-Repository maintainers can replace an image using **Add file → Upload files**. Keep the filename `mfx.hfe` or `mfx.img`, then click **Commit changes** to publish the replacement. Upload the matching HFE and IMG together for each build and update the version in this README.
