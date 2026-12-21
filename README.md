@@ -1,13 +1,10 @@
-Download MFX 0.5 (Build 0060)
-https://github.com/mfeistee/MFX-Download
-
-Download either boot image directly. Use just one of these files.
-HFE: https://raw.githubusercontent.com/mfeistee/MFX-Download/main/mfx.hfe
-IMG: https://raw.githubusercontent.com/mfeistee/MFX-Download/main/mfx.img
-
 # MFX 0.5 Hardware Test · Build 0060
 
 MFX boots an Akai rack sampler as a live stereo effect.
+
+## Download the firmware
+
+Open [mfx.hfe](mfx.hfe) or [mfx.img](mfx.img) and click **Download raw file**. You only need one image.
 
 ## Boot from a Gotek with FlashFloppy
 
@@ -30,3 +27,7 @@ You need a Gotek running FlashFloppy and a USB drive that already works with it.
 
 Set `host = akai` in the active `FF.CFG` so FlashFloppy recognizes the raw
 Akai HD format. See the [FlashFloppy Akai guide](https://github.com/keirf/flashfloppy/wiki/Host-Platforms#akai).
+
+## Updating the download files
+
+Repository maintainers can replace an image using **Add file → Upload files**. Keep the filename `mfx.hfe` or `mfx.img`, then click **Commit changes** to publish the replacement. Upload the matching HFE and IMG together for each build and update the build number in this README.
