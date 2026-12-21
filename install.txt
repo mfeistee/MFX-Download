@@ -1,7 +1,9 @@
 Download MFX 0.5 (Build 0060)
-https://github.com/mfeistee/MFX-Download/blob/main/mfx.hfe
+https://github.com/mfeistee/MFX-Download
 
-Open the link and click Download raw file to save mfx.hfe.
+Download either boot image directly. Use just one of these files.
+HFE: https://raw.githubusercontent.com/mfeistee/MFX-Download/main/mfx.hfe
+IMG: https://raw.githubusercontent.com/mfeistee/MFX-Download/main/mfx.img
 
 # MFX 0.5 Hardware Test · Build 0060
 
@@ -9,10 +11,10 @@ MFX boots an Akai rack sampler as a live stereo effect.
 
 ## Boot from a Gotek with FlashFloppy
 
-You need a Gotek running FlashFloppy and a USB drive that already works with it. Keep your normal Akai boot image available so you can switch back after the test.
+You need a Gotek running FlashFloppy and a USB drive that already works with it. Keep your normal Akai boot image available so you can switch back after the test. The HFE and raw Akai IMG contain the same firmware.
 
-1. Copy `mfx.hfe` to the Gotek USB drive. In indexed mode, rename a copy to
-   an unused slot such as `DSKA0001.HFE`.
+1. Copy `mfx.hfe` or `mfx.img` to the Gotek USB drive. In indexed mode,
+   rename a copy to an unused slot such as `DSKA0001.HFE` or `DSKA0001.IMG`.
 2. Connect your interface's stereo line outputs to the sampler's analog left and
    right inputs. Connect the sampler's stereo mix outputs to your interface's
    line inputs. Start with the return level down and avoid routing the return
@@ -23,3 +25,8 @@ You need a Gotek running FlashFloppy and a USB drive that already works with it.
    F3 Route. F4–F8 toggle global bypass. Use the cursor keys and datawheel to edit.
 5. To return to the original OS, select your normal boot image or remove the
    MFX disk image and power cycle. This package boots from disk.
+
+## FlashFloppy settings for IMG
+
+Set `host = akai` in the active `FF.CFG` so FlashFloppy recognizes the raw
+Akai HD format. See the [FlashFloppy Akai guide](https://github.com/keirf/flashfloppy/wiki/Host-Platforms#akai).
