@@ -6,6 +6,8 @@ MFX boots an Akai rack sampler as a live stereo effect.
 
 Open [mfx.hfe](mfx.hfe) or [mfx.img](mfx.img) and click **Download raw file**. You only need one image.
 
+![MFX cover showing the boot screen on an Akai S2800i](docs/mfx-cover.png)
+
 ## Boot from a Gotek with FlashFloppy
 
 You need a Gotek running FlashFloppy and a USB drive that already works with it. Keep your normal Akai boot image available so you can switch back after the test. The HFE and raw Akai IMG contain the same firmware.
